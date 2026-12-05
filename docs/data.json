@@ -1,15 +1,15 @@
 {
-  "fetched_at": "2026-12-04T06:38:28.048998+00:00",
+  "fetched_at": "2026-12-05T00:42:17.704880+00:00",
   "river_flow": [
     {
       "station_name": "Garissa Bridge (WRA)",
       "latitude": -0.4532,
       "longitude": 39.6461,
-      "water_level_m": 2.69,
+      "water_level_m": 4.49,
       "flood_threshold_m": 4.5,
-      "discharge_m3s": 267.1,
+      "discharge_m3s": 332.8,
       "status": "Normal",
-      "updated_at": "2026-12-04T03:38:28.048998+00:00"
+      "updated_at": "2026-12-04T22:42:17.704880+00:00"
     }
   ],
   "vegetation_health": [
@@ -17,75 +17,75 @@
       "county": "Garissa County",
       "latitude": -0.45,
       "longitude": 39.65,
-      "vci_score": 54.4,
-      "status": "Normal",
-      "updated_at": "2026-12-04T06:38:28.048998+00:00"
+      "vci_score": 48.3,
+      "status": "Moderate Drought",
+      "updated_at": "2026-12-04T00:42:17.704880+00:00"
     },
     {
       "county": "Tana River County",
       "latitude": -1.5,
       "longitude": 40.0,
-      "vci_score": 45.3,
-      "status": "Moderate Drought",
-      "updated_at": "2026-12-04T06:38:28.048998+00:00"
+      "vci_score": 54.4,
+      "status": "Normal",
+      "updated_at": "2026-12-05T00:42:17.704880+00:00"
     },
     {
       "county": "Kitui County",
       "latitude": -1.36,
       "longitude": 38.01,
-      "vci_score": 46.8,
+      "vci_score": 35.0,
       "status": "Moderate Drought",
-      "updated_at": "2026-12-04T06:38:28.048998+00:00"
+      "updated_at": "2026-12-04T00:42:17.704880+00:00"
     }
   ],
   "headwater_health": {
     "region": "Upper Basin (Nyeri/Nyandarua)",
     "latitude": -0.41,
     "longitude": 36.95,
-    "forest_cover_pct": 15.5,
-    "streamflow_trend": "Declining",
-    "deforestation_alerts": 2,
-    "updated_at": "2026-12-03T06:38:28.048998+00:00"
+    "forest_cover_pct": 21.2,
+    "streamflow_trend": "Stable",
+    "deforestation_alerts": 4,
+    "updated_at": "2026-12-01T00:42:17.704880+00:00"
   },
   "biodiversity": [
     {
       "species": "Elephant (Route 13)",
-      "tracked_individuals": 12,
+      "tracked_individuals": 22,
       "location_cluster": {
-        "latitude": -0.9611,
-        "longitude": 39.0465
+        "latitude": -0.5439,
+        "longitude": 39.3025
       },
-      "movement_status": "Stationary",
-      "updated_at": "2026-12-04T03:38:28.048998+00:00"
+      "movement_status": "Foraging",
+      "updated_at": "2026-12-04T18:42:17.704880+00:00"
     },
     {
       "species": "Hirola Antelope",
-      "tracked_individuals": 71,
+      "tracked_individuals": 42,
       "location_cluster": {
-        "latitude": -1.4313,
-        "longitude": 40.0377
+        "latitude": -1.499,
+        "longitude": 40.0971
       },
       "movement_status": "Grazing (Protected Area)",
-      "updated_at": "2026-12-03T06:38:28.048998+00:00"
+      "updated_at": "2026-12-05T00:42:17.704880+00:00"
     }
   ],
   "economic_value": {
-    "livestock_offtake_daily": 1006,
-    "average_price_kes": 33733,
-    "cold_chain_nodes_active": 9,
-    "solar_uptime_pct": 96.3,
-    "updated_at": "2026-12-04T06:38:28.048998+00:00"
+    "livestock_offtake_daily": 1012,
+    "average_price_kes": 41729,
+    "cold_chain_nodes_active": 8,
+    "solar_uptime_pct": 95.7,
+    "updated_at": "2026-12-05T00:42:17.704880+00:00"
   },
   "governance": {
-    "ccri_grants_allocated_kes": 9807899,
+    "ccri_grants_allocated_kes": 8144246,
     "cfa_restructuring_status": "Planning",
-    "active_community_forest_associations": 17,
-    "updated_at": "2026-11-27T06:38:28.048998+00:00"
+    "active_community_forest_associations": 14,
+    "updated_at": "2026-11-18T00:42:17.704880+00:00"
   },
   "warm_data": {
     "source": "Somali Indigenous Oracles (Council of Elders)",
-    "seasonal_forecast": "High likelihood of flash floods in lower basin; move livestock to higher ground.",
-    "community_sentiment": "Preparing Action",
-    "updated_at": "2026-11-19T06:38:28.048998+00:00"
+    "seasonal_forecast": "Delayed short rains expected; conserve dry-season grazing areas.",
+    "community_sentiment": "Cautiously Optimistic",
+    "updated_at": "2026-11-23T00:42:17.704880+00:00"
   }
 }
