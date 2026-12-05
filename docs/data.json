@@ -1,15 +1,15 @@
 {
-  "fetched_at": "2026-12-05T00:42:17.704880+00:00",
+  "fetched_at": "2026-12-05T14:57:44.854789+00:00",
   "river_flow": [
     {
       "station_name": "Garissa Bridge (WRA)",
       "latitude": -0.4532,
       "longitude": 39.6461,
-      "water_level_m": 4.49,
+      "water_level_m": 4.43,
       "flood_threshold_m": 4.5,
-      "discharge_m3s": 332.8,
-      "status": "Normal",
-      "updated_at": "2026-12-04T22:42:17.704880+00:00"
+      "discharge_m3s": 303.8,
+      "status": "Alert",
+      "updated_at": "2026-12-05T07:57:44.854789+00:00"
     }
   ],
   "vegetation_health": [
@@ -17,25 +17,25 @@
       "county": "Garissa County",
       "latitude": -0.45,
       "longitude": 39.65,
-      "vci_score": 48.3,
+      "vci_score": 45.3,
       "status": "Moderate Drought",
-      "updated_at": "2026-12-04T00:42:17.704880+00:00"
+      "updated_at": "2026-12-03T14:57:44.854789+00:00"
     },
     {
       "county": "Tana River County",
       "latitude": -1.5,
       "longitude": 40.0,
-      "vci_score": 54.4,
-      "status": "Normal",
-      "updated_at": "2026-12-05T00:42:17.704880+00:00"
+      "vci_score": 38.5,
+      "status": "Moderate Drought",
+      "updated_at": "2026-12-05T14:57:44.854789+00:00"
     },
     {
       "county": "Kitui County",
       "latitude": -1.36,
       "longitude": 38.01,
-      "vci_score": 35.0,
+      "vci_score": 45.4,
       "status": "Moderate Drought",
-      "updated_at": "2026-12-04T00:42:17.704880+00:00"
+      "updated_at": "2026-12-04T14:57:44.854789+00:00"
     }
   ],
   "headwater_health": {
@@ -43,49 +43,49 @@
     "latitude": -0.41,
     "longitude": 36.95,
     "forest_cover_pct": 21.2,
-    "streamflow_trend": "Stable",
-    "deforestation_alerts": 4,
-    "updated_at": "2026-12-01T00:42:17.704880+00:00"
+    "streamflow_trend": "Improving",
+    "deforestation_alerts": 0,
+    "updated_at": "2026-12-03T14:57:44.854789+00:00"
   },
   "biodiversity": [
     {
       "species": "Elephant (Route 13)",
-      "tracked_individuals": 22,
+      "tracked_individuals": 13,
       "location_cluster": {
-        "latitude": -0.5439,
-        "longitude": 39.3025
+        "latitude": -0.6233,
+        "longitude": 39.6088
       },
-      "movement_status": "Foraging",
-      "updated_at": "2026-12-04T18:42:17.704880+00:00"
+      "movement_status": "Migrating South",
+      "updated_at": "2026-12-05T09:57:44.854789+00:00"
     },
     {
       "species": "Hirola Antelope",
-      "tracked_individuals": 42,
+      "tracked_individuals": 64,
       "location_cluster": {
-        "latitude": -1.499,
-        "longitude": 40.0971
+        "latitude": -1.3387,
+        "longitude": 40.0616
       },
       "movement_status": "Grazing (Protected Area)",
-      "updated_at": "2026-12-05T00:42:17.704880+00:00"
+      "updated_at": "2026-12-05T14:57:44.854789+00:00"
     }
   ],
   "economic_value": {
-    "livestock_offtake_daily": 1012,
-    "average_price_kes": 41729,
-    "cold_chain_nodes_active": 8,
-    "solar_uptime_pct": 95.7,
-    "updated_at": "2026-12-05T00:42:17.704880+00:00"
+    "livestock_offtake_daily": 773,
+    "average_price_kes": 40205,
+    "cold_chain_nodes_active": 10,
+    "solar_uptime_pct": 92.7,
+    "updated_at": "2026-12-05T14:57:44.854789+00:00"
   },
   "governance": {
-    "ccri_grants_allocated_kes": 8144246,
+    "ccri_grants_allocated_kes": 14427566,
     "cfa_restructuring_status": "Planning",
-    "active_community_forest_associations": 14,
-    "updated_at": "2026-11-18T00:42:17.704880+00:00"
+    "active_community_forest_associations": 15,
+    "updated_at": "2026-11-18T14:57:44.854789+00:00"
   },
   "warm_data": {
     "source": "Somali Indigenous Oracles (Council of Elders)",
-    "seasonal_forecast": "Delayed short rains expected; conserve dry-season grazing areas.",
-    "community_sentiment": "Cautiously Optimistic",
-    "updated_at": "2026-11-23T00:42:17.704880+00:00"
+    "seasonal_forecast": "Favorable rains indicated by local flora indicators; prepare for planting.",
+    "community_sentiment": "Concerned (Drought)",
+    "updated_at": "2026-11-07T14:57:44.854789+00:00"
   }
 }
