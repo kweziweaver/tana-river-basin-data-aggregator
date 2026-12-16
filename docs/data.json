@@ -1,15 +1,15 @@
 {
-  "fetched_at": "2026-12-16T16:31:23.406597+00:00",
+  "fetched_at": "2026-12-16T23:49:16.097590+00:00",
   "river_flow": [
     {
       "station_name": "Garissa Bridge (WRA)",
       "latitude": -0.4532,
       "longitude": 39.6461,
-      "water_level_m": 4.68,
+      "water_level_m": 4.19,
       "flood_threshold_m": 4.5,
-      "discharge_m3s": 180.5,
-      "status": "Normal",
-      "updated_at": "2026-12-16T10:31:23.406597+00:00"
+      "discharge_m3s": 282.6,
+      "status": "Alert",
+      "updated_at": "2026-12-16T22:49:16.097590+00:00"
     }
   ],
   "vegetation_health": [
@@ -17,75 +17,75 @@
       "county": "Garissa County",
       "latitude": -0.45,
       "longitude": 39.65,
-      "vci_score": 22.6,
+      "vci_score": 31.3,
       "status": "Severe Drought",
-      "updated_at": "2026-12-15T16:31:23.406597+00:00"
+      "updated_at": "2026-12-14T23:49:16.097590+00:00"
     },
     {
       "county": "Tana River County",
       "latitude": -1.5,
       "longitude": 40.0,
-      "vci_score": 39.7,
+      "vci_score": 39.4,
       "status": "Moderate Drought",
-      "updated_at": "2026-12-16T16:31:23.406597+00:00"
+      "updated_at": "2026-12-14T23:49:16.097590+00:00"
     },
     {
       "county": "Kitui County",
       "latitude": -1.36,
       "longitude": 38.01,
-      "vci_score": 22.2,
-      "status": "Severe Drought",
-      "updated_at": "2026-12-15T16:31:23.406597+00:00"
+      "vci_score": 59.3,
+      "status": "Normal",
+      "updated_at": "2026-12-16T23:49:16.097590+00:00"
     }
   ],
   "headwater_health": {
     "region": "Upper Basin (Nyeri/Nyandarua)",
     "latitude": -0.41,
     "longitude": 36.95,
-    "forest_cover_pct": 17.6,
-    "streamflow_trend": "Stable",
-    "deforestation_alerts": 5,
-    "updated_at": "2026-12-14T16:31:23.406597+00:00"
+    "forest_cover_pct": 24.1,
+    "streamflow_trend": "Declining",
+    "deforestation_alerts": 1,
+    "updated_at": "2026-12-14T23:49:16.097590+00:00"
   },
   "biodiversity": [
     {
       "species": "Elephant (Route 13)",
       "tracked_individuals": 24,
       "location_cluster": {
-        "latitude": -0.6987,
-        "longitude": 39.2754
+        "latitude": -0.7045,
+        "longitude": 39.1717
       },
-      "movement_status": "Migrating South",
-      "updated_at": "2026-12-16T08:31:23.406597+00:00"
+      "movement_status": "Foraging",
+      "updated_at": "2026-12-16T17:49:16.097590+00:00"
     },
     {
       "species": "Hirola Antelope",
-      "tracked_individuals": 68,
+      "tracked_individuals": 44,
       "location_cluster": {
-        "latitude": -1.4278,
-        "longitude": 40.1598
+        "latitude": -1.4013,
+        "longitude": 40.4852
       },
       "movement_status": "Grazing (Protected Area)",
-      "updated_at": "2026-12-15T16:31:23.406597+00:00"
+      "updated_at": "2026-12-14T23:49:16.097590+00:00"
     }
   ],
   "economic_value": {
-    "livestock_offtake_daily": 774,
-    "average_price_kes": 35038,
-    "cold_chain_nodes_active": 14,
-    "solar_uptime_pct": 96.2,
-    "updated_at": "2026-12-16T16:31:23.406597+00:00"
+    "livestock_offtake_daily": 749,
+    "average_price_kes": 30360,
+    "cold_chain_nodes_active": 15,
+    "solar_uptime_pct": 92.7,
+    "updated_at": "2026-12-16T23:49:16.097590+00:00"
   },
   "governance": {
-    "ccri_grants_allocated_kes": 11063792,
-    "cfa_restructuring_status": "In Progress",
-    "active_community_forest_associations": 23,
-    "updated_at": "2026-11-29T16:31:23.406597+00:00"
+    "ccri_grants_allocated_kes": 8394481,
+    "cfa_restructuring_status": "Phase 1 Complete",
+    "active_community_forest_associations": 19,
+    "updated_at": "2026-12-05T23:49:16.097590+00:00"
   },
   "warm_data": {
     "source": "Somali Indigenous Oracles (Council of Elders)",
-    "seasonal_forecast": "High likelihood of flash floods in lower basin; move livestock to higher ground.",
-    "community_sentiment": "Cautiously Optimistic",
-    "updated_at": "2026-11-27T16:31:23.406597+00:00"
+    "seasonal_forecast": "Favorable rains indicated by local flora indicators; prepare for planting.",
+    "community_sentiment": "Concerned (Drought)",
+    "updated_at": "2026-12-06T23:49:16.097590+00:00"
   }
 }
