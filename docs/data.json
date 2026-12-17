@@ -1,15 +1,15 @@
 {
-  "fetched_at": "2026-12-16T23:49:16.097590+00:00",
+  "fetched_at": "2026-12-17T12:09:17.048802+00:00",
   "river_flow": [
     {
       "station_name": "Garissa Bridge (WRA)",
       "latitude": -0.4532,
       "longitude": 39.6461,
-      "water_level_m": 4.19,
+      "water_level_m": 3.46,
       "flood_threshold_m": 4.5,
-      "discharge_m3s": 282.6,
-      "status": "Alert",
-      "updated_at": "2026-12-16T22:49:16.097590+00:00"
+      "discharge_m3s": 252.5,
+      "status": "Normal",
+      "updated_at": "2026-12-17T05:09:17.048802+00:00"
     }
   ],
   "vegetation_health": [
@@ -17,75 +17,75 @@
       "county": "Garissa County",
       "latitude": -0.45,
       "longitude": 39.65,
-      "vci_score": 31.3,
-      "status": "Severe Drought",
-      "updated_at": "2026-12-14T23:49:16.097590+00:00"
+      "vci_score": 57.7,
+      "status": "Normal",
+      "updated_at": "2026-12-15T12:09:17.048802+00:00"
     },
     {
       "county": "Tana River County",
       "latitude": -1.5,
       "longitude": 40.0,
-      "vci_score": 39.4,
+      "vci_score": 49.4,
       "status": "Moderate Drought",
-      "updated_at": "2026-12-14T23:49:16.097590+00:00"
+      "updated_at": "2026-12-16T12:09:17.048802+00:00"
     },
     {
       "county": "Kitui County",
       "latitude": -1.36,
       "longitude": 38.01,
-      "vci_score": 59.3,
+      "vci_score": 55.1,
       "status": "Normal",
-      "updated_at": "2026-12-16T23:49:16.097590+00:00"
+      "updated_at": "2026-12-15T12:09:17.048802+00:00"
     }
   ],
   "headwater_health": {
     "region": "Upper Basin (Nyeri/Nyandarua)",
     "latitude": -0.41,
     "longitude": 36.95,
-    "forest_cover_pct": 24.1,
+    "forest_cover_pct": 20.3,
     "streamflow_trend": "Declining",
-    "deforestation_alerts": 1,
-    "updated_at": "2026-12-14T23:49:16.097590+00:00"
+    "deforestation_alerts": 5,
+    "updated_at": "2026-12-14T12:09:17.048802+00:00"
   },
   "biodiversity": [
     {
       "species": "Elephant (Route 13)",
-      "tracked_individuals": 24,
+      "tracked_individuals": 22,
       "location_cluster": {
-        "latitude": -0.7045,
-        "longitude": 39.1717
+        "latitude": -0.7212,
+        "longitude": 39.6666
       },
-      "movement_status": "Foraging",
-      "updated_at": "2026-12-16T17:49:16.097590+00:00"
+      "movement_status": "Migrating South",
+      "updated_at": "2026-12-17T02:09:17.048802+00:00"
     },
     {
       "species": "Hirola Antelope",
-      "tracked_individuals": 44,
+      "tracked_individuals": 77,
       "location_cluster": {
-        "latitude": -1.4013,
-        "longitude": 40.4852
+        "latitude": -1.2384,
+        "longitude": 40.1021
       },
       "movement_status": "Grazing (Protected Area)",
-      "updated_at": "2026-12-14T23:49:16.097590+00:00"
+      "updated_at": "2026-12-16T12:09:17.048802+00:00"
     }
   ],
   "economic_value": {
-    "livestock_offtake_daily": 749,
-    "average_price_kes": 30360,
-    "cold_chain_nodes_active": 15,
-    "solar_uptime_pct": 92.7,
-    "updated_at": "2026-12-16T23:49:16.097590+00:00"
+    "livestock_offtake_daily": 583,
+    "average_price_kes": 30655,
+    "cold_chain_nodes_active": 13,
+    "solar_uptime_pct": 93.1,
+    "updated_at": "2026-12-17T12:09:17.048802+00:00"
   },
   "governance": {
-    "ccri_grants_allocated_kes": 8394481,
+    "ccri_grants_allocated_kes": 13428311,
     "cfa_restructuring_status": "Phase 1 Complete",
-    "active_community_forest_associations": 19,
-    "updated_at": "2026-12-05T23:49:16.097590+00:00"
+    "active_community_forest_associations": 16,
+    "updated_at": "2026-12-12T12:09:17.048802+00:00"
   },
   "warm_data": {
     "source": "Somali Indigenous Oracles (Council of Elders)",
-    "seasonal_forecast": "Favorable rains indicated by local flora indicators; prepare for planting.",
-    "community_sentiment": "Concerned (Drought)",
-    "updated_at": "2026-12-06T23:49:16.097590+00:00"
+    "seasonal_forecast": "Delayed short rains expected; conserve dry-season grazing areas.",
+    "community_sentiment": "Cautiously Optimistic",
+    "updated_at": "2026-11-20T12:09:17.048802+00:00"
   }
 }
