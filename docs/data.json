@@ -1,15 +1,15 @@
 {
-  "fetched_at": "2026-12-22T22:48:08.193979+00:00",
+  "fetched_at": "2026-12-23T12:55:38.176641+00:00",
   "river_flow": [
     {
       "station_name": "Garissa Bridge (WRA)",
       "latitude": -0.4532,
       "longitude": 39.6461,
-      "water_level_m": 4.69,
+      "water_level_m": 4.41,
       "flood_threshold_m": 4.5,
-      "discharge_m3s": 281.3,
+      "discharge_m3s": 413.8,
       "status": "Normal",
-      "updated_at": "2026-12-22T13:48:08.193979+00:00"
+      "updated_at": "2026-12-23T03:55:38.176641+00:00"
     }
   ],
   "vegetation_health": [
@@ -17,75 +17,75 @@
       "county": "Garissa County",
       "latitude": -0.45,
       "longitude": 39.65,
-      "vci_score": 45.5,
+      "vci_score": 47.9,
       "status": "Moderate Drought",
-      "updated_at": "2026-12-22T22:48:08.193979+00:00"
+      "updated_at": "2026-12-23T12:55:38.176641+00:00"
     },
     {
       "county": "Tana River County",
       "latitude": -1.5,
       "longitude": 40.0,
-      "vci_score": 34.1,
-      "status": "Severe Drought",
-      "updated_at": "2026-12-22T22:48:08.193979+00:00"
+      "vci_score": 58.0,
+      "status": "Normal",
+      "updated_at": "2026-12-23T12:55:38.176641+00:00"
     },
     {
       "county": "Kitui County",
       "latitude": -1.36,
       "longitude": 38.01,
-      "vci_score": 34.4,
-      "status": "Severe Drought",
-      "updated_at": "2026-12-20T22:48:08.193979+00:00"
+      "vci_score": 44.1,
+      "status": "Moderate Drought",
+      "updated_at": "2026-12-23T12:55:38.176641+00:00"
     }
   ],
   "headwater_health": {
     "region": "Upper Basin (Nyeri/Nyandarua)",
     "latitude": -0.41,
     "longitude": 36.95,
-    "forest_cover_pct": 16.7,
-    "streamflow_trend": "Declining",
-    "deforestation_alerts": 3,
-    "updated_at": "2026-12-18T22:48:08.193979+00:00"
+    "forest_cover_pct": 16.4,
+    "streamflow_trend": "Improving",
+    "deforestation_alerts": 0,
+    "updated_at": "2026-12-19T12:55:38.176641+00:00"
   },
   "biodiversity": [
     {
       "species": "Elephant (Route 13)",
-      "tracked_individuals": 30,
+      "tracked_individuals": 18,
       "location_cluster": {
-        "latitude": -0.7719,
-        "longitude": 39.5043
+        "latitude": -0.9887,
+        "longitude": 39.4117
       },
-      "movement_status": "Stationary",
-      "updated_at": "2026-12-22T20:48:08.193979+00:00"
+      "movement_status": "Migrating South",
+      "updated_at": "2026-12-23T10:55:38.176641+00:00"
     },
     {
       "species": "Hirola Antelope",
       "tracked_individuals": 51,
       "location_cluster": {
-        "latitude": -1.2526,
-        "longitude": 40.3891
+        "latitude": -1.3353,
+        "longitude": 40.0471
       },
       "movement_status": "Grazing (Protected Area)",
-      "updated_at": "2026-12-22T22:48:08.193979+00:00"
+      "updated_at": "2026-12-21T12:55:38.176641+00:00"
     }
   ],
   "economic_value": {
-    "livestock_offtake_daily": 582,
-    "average_price_kes": 37887,
-    "cold_chain_nodes_active": 13,
-    "solar_uptime_pct": 99.9,
-    "updated_at": "2026-12-22T22:48:08.193979+00:00"
+    "livestock_offtake_daily": 934,
+    "average_price_kes": 41113,
+    "cold_chain_nodes_active": 8,
+    "solar_uptime_pct": 93.0,
+    "updated_at": "2026-12-23T12:55:38.176641+00:00"
   },
   "governance": {
-    "ccri_grants_allocated_kes": 9750749,
-    "cfa_restructuring_status": "In Progress",
-    "active_community_forest_associations": 23,
-    "updated_at": "2026-12-06T22:48:08.193979+00:00"
+    "ccri_grants_allocated_kes": 18852324,
+    "cfa_restructuring_status": "Phase 1 Complete",
+    "active_community_forest_associations": 24,
+    "updated_at": "2026-12-06T12:55:38.176641+00:00"
   },
   "warm_data": {
     "source": "Somali Indigenous Oracles (Council of Elders)",
     "seasonal_forecast": "High likelihood of flash floods in lower basin; move livestock to higher ground.",
-    "community_sentiment": "Concerned (Drought)",
-    "updated_at": "2026-12-07T22:48:08.193979+00:00"
+    "community_sentiment": "Preparing Action",
+    "updated_at": "2026-11-26T12:55:38.176641+00:00"
   }
 }
