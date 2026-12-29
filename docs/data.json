@@ -1,15 +1,15 @@
 {
-  "fetched_at": "2026-12-28T15:14:30.575863+00:00",
+  "fetched_at": "2026-12-29T01:32:22.408877+00:00",
   "river_flow": [
     {
       "station_name": "Garissa Bridge (WRA)",
       "latitude": -0.4532,
       "longitude": 39.6461,
-      "water_level_m": 3.72,
+      "water_level_m": 2.67,
       "flood_threshold_m": 4.5,
-      "discharge_m3s": 236.8,
+      "discharge_m3s": 375.2,
       "status": "Normal",
-      "updated_at": "2026-12-28T12:14:30.575863+00:00"
+      "updated_at": "2026-12-28T14:32:22.408877+00:00"
     }
   ],
   "vegetation_health": [
@@ -17,75 +17,75 @@
       "county": "Garissa County",
       "latitude": -0.45,
       "longitude": 39.65,
-      "vci_score": 26.6,
+      "vci_score": 22.9,
       "status": "Severe Drought",
-      "updated_at": "2026-12-27T15:14:30.575863+00:00"
+      "updated_at": "2026-12-29T01:32:22.408877+00:00"
     },
     {
       "county": "Tana River County",
       "latitude": -1.5,
       "longitude": 40.0,
-      "vci_score": 31.9,
-      "status": "Severe Drought",
-      "updated_at": "2026-12-26T15:14:30.575863+00:00"
+      "vci_score": 36.8,
+      "status": "Moderate Drought",
+      "updated_at": "2026-12-29T01:32:22.408877+00:00"
     },
     {
       "county": "Kitui County",
       "latitude": -1.36,
       "longitude": 38.01,
-      "vci_score": 23.7,
+      "vci_score": 28.1,
       "status": "Severe Drought",
-      "updated_at": "2026-12-26T15:14:30.575863+00:00"
+      "updated_at": "2026-12-28T01:32:22.408877+00:00"
     }
   ],
   "headwater_health": {
     "region": "Upper Basin (Nyeri/Nyandarua)",
     "latitude": -0.41,
     "longitude": 36.95,
-    "forest_cover_pct": 15.0,
-    "streamflow_trend": "Improving",
-    "deforestation_alerts": 3,
-    "updated_at": "2026-12-25T15:14:30.575863+00:00"
+    "forest_cover_pct": 22.1,
+    "streamflow_trend": "Stable",
+    "deforestation_alerts": 4,
+    "updated_at": "2026-12-27T01:32:22.408877+00:00"
   },
   "biodiversity": [
     {
       "species": "Elephant (Route 13)",
-      "tracked_individuals": 22,
+      "tracked_individuals": 13,
       "location_cluster": {
-        "latitude": -0.8581,
-        "longitude": 39.1711
+        "latitude": -0.7704,
+        "longitude": 39.1185
       },
-      "movement_status": "Migrating South",
-      "updated_at": "2026-12-28T05:14:30.575863+00:00"
+      "movement_status": "Stationary",
+      "updated_at": "2026-12-28T18:32:22.408877+00:00"
     },
     {
       "species": "Hirola Antelope",
-      "tracked_individuals": 70,
+      "tracked_individuals": 53,
       "location_cluster": {
-        "latitude": -1.4177,
-        "longitude": 40.163
+        "latitude": -1.2609,
+        "longitude": 40.0066
       },
       "movement_status": "Grazing (Protected Area)",
-      "updated_at": "2026-12-28T15:14:30.575863+00:00"
+      "updated_at": "2026-12-28T01:32:22.408877+00:00"
     }
   ],
   "economic_value": {
-    "livestock_offtake_daily": 607,
-    "average_price_kes": 40561,
-    "cold_chain_nodes_active": 10,
-    "solar_uptime_pct": 92.9,
-    "updated_at": "2026-12-28T15:14:30.575863+00:00"
+    "livestock_offtake_daily": 1153,
+    "average_price_kes": 36520,
+    "cold_chain_nodes_active": 13,
+    "solar_uptime_pct": 92.4,
+    "updated_at": "2026-12-29T01:32:22.408877+00:00"
   },
   "governance": {
-    "ccri_grants_allocated_kes": 11054428,
+    "ccri_grants_allocated_kes": 7788337,
     "cfa_restructuring_status": "Planning",
     "active_community_forest_associations": 14,
-    "updated_at": "2026-12-17T15:14:30.575863+00:00"
+    "updated_at": "2026-12-20T01:32:22.408877+00:00"
   },
   "warm_data": {
     "source": "Somali Indigenous Oracles (Council of Elders)",
-    "seasonal_forecast": "Favorable rains indicated by local flora indicators; prepare for planting.",
+    "seasonal_forecast": "High likelihood of flash floods in lower basin; move livestock to higher ground.",
     "community_sentiment": "Cautiously Optimistic",
-    "updated_at": "2026-12-01T15:14:30.575863+00:00"
+    "updated_at": "2026-12-15T01:32:22.408877+00:00"
   }
 }
