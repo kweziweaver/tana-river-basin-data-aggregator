@@ -1,15 +1,15 @@
 {
-  "fetched_at": "2026-12-29T23:11:28.389185+00:00",
+  "fetched_at": "2026-12-30T13:28:24.440621+00:00",
   "river_flow": [
     {
       "station_name": "Garissa Bridge (WRA)",
       "latitude": -0.4532,
       "longitude": 39.6461,
-      "water_level_m": 3.7,
+      "water_level_m": 4.7,
       "flood_threshold_m": 4.5,
-      "discharge_m3s": 159.3,
+      "discharge_m3s": 331.6,
       "status": "Normal",
-      "updated_at": "2026-12-29T14:11:28.389185+00:00"
+      "updated_at": "2026-12-30T13:28:24.440621+00:00"
     }
   ],
   "vegetation_health": [
@@ -17,75 +17,75 @@
       "county": "Garissa County",
       "latitude": -0.45,
       "longitude": 39.65,
-      "vci_score": 59.8,
-      "status": "Normal",
-      "updated_at": "2026-12-28T23:11:28.389185+00:00"
+      "vci_score": 49.6,
+      "status": "Moderate Drought",
+      "updated_at": "2026-12-30T13:28:24.440621+00:00"
     },
     {
       "county": "Tana River County",
       "latitude": -1.5,
       "longitude": 40.0,
-      "vci_score": 29.3,
-      "status": "Severe Drought",
-      "updated_at": "2026-12-28T23:11:28.389185+00:00"
+      "vci_score": 56.5,
+      "status": "Normal",
+      "updated_at": "2026-12-30T13:28:24.440621+00:00"
     },
     {
       "county": "Kitui County",
       "latitude": -1.36,
       "longitude": 38.01,
-      "vci_score": 34.2,
+      "vci_score": 25.8,
       "status": "Severe Drought",
-      "updated_at": "2026-12-28T23:11:28.389185+00:00"
+      "updated_at": "2026-12-29T13:28:24.440621+00:00"
     }
   ],
   "headwater_health": {
     "region": "Upper Basin (Nyeri/Nyandarua)",
     "latitude": -0.41,
     "longitude": 36.95,
-    "forest_cover_pct": 24.9,
-    "streamflow_trend": "Improving",
-    "deforestation_alerts": 3,
-    "updated_at": "2026-12-24T23:11:28.389185+00:00"
+    "forest_cover_pct": 19.1,
+    "streamflow_trend": "Declining",
+    "deforestation_alerts": 2,
+    "updated_at": "2026-12-25T13:28:24.440621+00:00"
   },
   "biodiversity": [
     {
       "species": "Elephant (Route 13)",
-      "tracked_individuals": 30,
+      "tracked_individuals": 27,
       "location_cluster": {
-        "latitude": -0.9592,
-        "longitude": 39.5645
+        "latitude": -0.7084,
+        "longitude": 39.2486
       },
       "movement_status": "Stationary",
-      "updated_at": "2026-12-29T21:11:28.389185+00:00"
+      "updated_at": "2026-12-30T10:28:24.440621+00:00"
     },
     {
       "species": "Hirola Antelope",
-      "tracked_individuals": 56,
+      "tracked_individuals": 54,
       "location_cluster": {
-        "latitude": -1.211,
-        "longitude": 40.2076
+        "latitude": -1.2528,
+        "longitude": 40.0917
       },
       "movement_status": "Grazing (Protected Area)",
-      "updated_at": "2026-12-27T23:11:28.389185+00:00"
+      "updated_at": "2026-12-30T13:28:24.440621+00:00"
     }
   ],
   "economic_value": {
-    "livestock_offtake_daily": 1070,
-    "average_price_kes": 30513,
-    "cold_chain_nodes_active": 12,
-    "solar_uptime_pct": 92.8,
-    "updated_at": "2026-12-29T23:11:28.389185+00:00"
+    "livestock_offtake_daily": 1023,
+    "average_price_kes": 37912,
+    "cold_chain_nodes_active": 11,
+    "solar_uptime_pct": 93.4,
+    "updated_at": "2026-12-30T13:28:24.440621+00:00"
   },
   "governance": {
-    "ccri_grants_allocated_kes": 18860527,
+    "ccri_grants_allocated_kes": 5484432,
     "cfa_restructuring_status": "Planning",
-    "active_community_forest_associations": 21,
-    "updated_at": "2026-12-17T23:11:28.389185+00:00"
+    "active_community_forest_associations": 10,
+    "updated_at": "2026-12-22T13:28:24.440621+00:00"
   },
   "warm_data": {
     "source": "Somali Indigenous Oracles (Council of Elders)",
     "seasonal_forecast": "Delayed short rains expected; conserve dry-season grazing areas.",
-    "community_sentiment": "Concerned (Drought)",
-    "updated_at": "2026-12-11T23:11:28.389185+00:00"
+    "community_sentiment": "Preparing Action",
+    "updated_at": "2026-12-15T13:28:24.440621+00:00"
   }
 }
