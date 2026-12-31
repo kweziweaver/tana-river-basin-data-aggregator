@@ -1,15 +1,15 @@
 {
-  "fetched_at": "2026-12-30T23:20:45.378809+00:00",
+  "fetched_at": "2026-12-31T13:43:15.530750+00:00",
   "river_flow": [
     {
       "station_name": "Garissa Bridge (WRA)",
       "latitude": -0.4532,
       "longitude": 39.6461,
-      "water_level_m": 4.7,
+      "water_level_m": 2.77,
       "flood_threshold_m": 4.5,
-      "discharge_m3s": 315.5,
+      "discharge_m3s": 357.3,
       "status": "Normal",
-      "updated_at": "2026-12-30T12:20:45.378809+00:00"
+      "updated_at": "2026-12-31T12:43:15.530750+00:00"
     }
   ],
   "vegetation_health": [
@@ -17,75 +17,75 @@
       "county": "Garissa County",
       "latitude": -0.45,
       "longitude": 39.65,
-      "vci_score": 29.2,
-      "status": "Severe Drought",
-      "updated_at": "2026-12-28T23:20:45.378809+00:00"
+      "vci_score": 49.7,
+      "status": "Moderate Drought",
+      "updated_at": "2026-12-31T13:43:15.530750+00:00"
     },
     {
       "county": "Tana River County",
       "latitude": -1.5,
       "longitude": 40.0,
-      "vci_score": 58.0,
+      "vci_score": 52.5,
       "status": "Normal",
-      "updated_at": "2026-12-30T23:20:45.378809+00:00"
+      "updated_at": "2026-12-31T13:43:15.530750+00:00"
     },
     {
       "county": "Kitui County",
       "latitude": -1.36,
       "longitude": 38.01,
-      "vci_score": 56.9,
-      "status": "Normal",
-      "updated_at": "2026-12-28T23:20:45.378809+00:00"
+      "vci_score": 22.1,
+      "status": "Severe Drought",
+      "updated_at": "2026-12-30T13:43:15.530750+00:00"
     }
   ],
   "headwater_health": {
     "region": "Upper Basin (Nyeri/Nyandarua)",
     "latitude": -0.41,
     "longitude": 36.95,
-    "forest_cover_pct": 24.9,
-    "streamflow_trend": "Improving",
-    "deforestation_alerts": 2,
-    "updated_at": "2026-12-28T23:20:45.378809+00:00"
+    "forest_cover_pct": 17.8,
+    "streamflow_trend": "Declining",
+    "deforestation_alerts": 5,
+    "updated_at": "2026-12-30T13:43:15.530750+00:00"
   },
   "biodiversity": [
     {
       "species": "Elephant (Route 13)",
-      "tracked_individuals": 29,
+      "tracked_individuals": 14,
       "location_cluster": {
-        "latitude": -0.7854,
-        "longitude": 39.5172
+        "latitude": -0.5051,
+        "longitude": 39.2783
       },
-      "movement_status": "Migrating South",
-      "updated_at": "2026-12-30T14:20:45.378809+00:00"
+      "movement_status": "Foraging",
+      "updated_at": "2026-12-31T06:43:15.530750+00:00"
     },
     {
       "species": "Hirola Antelope",
-      "tracked_individuals": 64,
+      "tracked_individuals": 74,
       "location_cluster": {
-        "latitude": -1.4675,
-        "longitude": 40.2493
+        "latitude": -1.4057,
+        "longitude": 40.3681
       },
       "movement_status": "Grazing (Protected Area)",
-      "updated_at": "2026-12-30T23:20:45.378809+00:00"
+      "updated_at": "2026-12-31T13:43:15.530750+00:00"
     }
   ],
   "economic_value": {
-    "livestock_offtake_daily": 988,
-    "average_price_kes": 40502,
-    "cold_chain_nodes_active": 8,
-    "solar_uptime_pct": 93.9,
-    "updated_at": "2026-12-30T23:20:45.378809+00:00"
+    "livestock_offtake_daily": 1046,
+    "average_price_kes": 33667,
+    "cold_chain_nodes_active": 9,
+    "solar_uptime_pct": 95.4,
+    "updated_at": "2026-12-31T13:43:15.530750+00:00"
   },
   "governance": {
-    "ccri_grants_allocated_kes": 11905460,
+    "ccri_grants_allocated_kes": 5328949,
     "cfa_restructuring_status": "In Progress",
-    "active_community_forest_associations": 16,
-    "updated_at": "2026-12-21T23:20:45.378809+00:00"
+    "active_community_forest_associations": 17,
+    "updated_at": "2026-12-21T13:43:15.530750+00:00"
   },
   "warm_data": {
     "source": "Somali Indigenous Oracles (Council of Elders)",
     "seasonal_forecast": "Favorable rains indicated by local flora indicators; prepare for planting.",
-    "community_sentiment": "Concerned (Drought)",
-    "updated_at": "2026-12-18T23:20:45.378809+00:00"
+    "community_sentiment": "Cautiously Optimistic",
+    "updated_at": "2026-12-02T13:43:15.530750+00:00"
   }
 }
